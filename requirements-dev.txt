@@ -1,0 +1,16 @@
+# Development dependencies
+-r requirements.txt
+
+# Testing
+pytest>=7.0.0
+pytest-cov>=4.0.0
+
+# Code quality
+black>=22.0.0
+flake8>=5.0.0
+mypy>=0.990
+isort>=5.10.0
+
+# Typing stubs
+types-requests>=2.28.0
+pandas-stubs>=1.5.0
